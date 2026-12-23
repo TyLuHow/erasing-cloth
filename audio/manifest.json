@@ -1,0 +1,444 @@
+{
+ "title": {
+  "file": "title.m4a",
+  "loop": true,
+  "dur": 29.9947,
+  "vars": 1,
+  "gain": 0.7,
+  "kind": "music"
+ },
+ "m1_snow": {
+  "file": "m1_snow.m4a",
+  "loop": true,
+  "dur": 48.0,
+  "vars": 1,
+  "gain": 0.55,
+  "kind": "music"
+ },
+ "m2_city": {
+  "file": "m2_city.m4a",
+  "loop": true,
+  "dur": 48.0,
+  "vars": 1,
+  "gain": 0.55,
+  "kind": "music"
+ },
+ "m3_sea": {
+  "file": "m3_sea.m4a",
+  "loop": true,
+  "dur": 48.0,
+  "vars": 1,
+  "gain": 0.6,
+  "kind": "music"
+ },
+ "m4_naraku_a": {
+  "file": "m4_naraku_a.m4a",
+  "loop": true,
+  "dur": 32.0,
+  "vars": 1,
+  "gain": 0.5,
+  "kind": "music"
+ },
+ "m4_naraku_b": {
+  "file": "m4_naraku_b.m4a",
+  "loop": true,
+  "dur": 32.0,
+  "vars": 1,
+  "gain": 0.55,
+  "kind": "music"
+ },
+ "m5_pier": {
+  "file": "m5_pier.m4a",
+  "loop": true,
+  "dur": 59.9893,
+  "vars": 1,
+  "gain": 0.55,
+  "kind": "music"
+ },
+ "m5_ferry": {
+  "file": "m5_ferry.m4a",
+  "loop": false,
+  "dur": 22.5,
+  "vars": 1,
+  "gain": 0.75,
+  "kind": "music"
+ },
+ "m6_now": {
+  "file": "m6_now.m4a",
+  "loop": false,
+  "dur": 30.0,
+  "vars": 1,
+  "gain": 0.6,
+  "kind": "music"
+ },
+ "clack": {
+  "file": "clack_1.m4a",
+  "loop": false,
+  "dur": 1.5,
+  "vars": 3,
+  "gain": 0.6,
+  "kind": "sfx",
+  "files": [
+   "clack_1.m4a",
+   "clack_2.m4a",
+   "clack_3.m4a"
+  ]
+ },
+ "tsuke_hit": {
+  "file": "tsuke_hit_1.m4a",
+  "loop": false,
+  "dur": 0.8,
+  "vars": 3,
+  "gain": 0.5,
+  "kind": "sfx",
+  "files": [
+   "tsuke_hit_1.m4a",
+   "tsuke_hit_2.m4a",
+   "tsuke_hit_3.m4a"
+  ]
+ },
+ "clack_roll": {
+  "file": "clack_roll.m4a",
+  "loop": false,
+  "dur": 5.0,
+  "vars": 1,
+  "gain": 0.55,
+  "kind": "sfx"
+ },
+ "align_hum": {
+  "file": "align_hum.m4a",
+  "loop": true,
+  "dur": 3.008,
+  "vars": 1,
+  "gain": 0.3,
+  "kind": "sfx"
+ },
+ "align_lock": {
+  "file": "align_lock.m4a",
+  "loop": false,
+  "dur": 2.7,
+  "vars": 1,
+  "gain": 0.85,
+  "kind": "sfx"
+ },
+ "portal_open": {
+  "file": "portal_open.m4a",
+  "loop": false,
+  "dur": 3.1986,
+  "vars": 1,
+  "gain": 0.75,
+  "kind": "sfx"
+ },
+ "step_snow": {
+  "file": "step_snow_1.m4a",
+  "loop": false,
+  "dur": 0.42,
+  "vars": 4,
+  "gain": 0.22,
+  "kind": "sfx",
+  "files": [
+   "step_snow_1.m4a",
+   "step_snow_2.m4a",
+   "step_snow_3.m4a",
+   "step_snow_4.m4a"
+  ]
+ },
+ "step_wood": {
+  "file": "step_wood_1.m4a",
+  "loop": false,
+  "dur": 0.55,
+  "vars": 4,
+  "gain": 0.25,
+  "kind": "sfx",
+  "files": [
+   "step_wood_1.m4a",
+   "step_wood_2.m4a",
+   "step_wood_3.m4a",
+   "step_wood_4.m4a"
+  ]
+ },
+ "step_water": {
+  "file": "step_water_1.m4a",
+  "loop": false,
+  "dur": 0.7,
+  "vars": 4,
+  "gain": 0.22,
+  "kind": "sfx",
+  "files": [
+   "step_water_1.m4a",
+   "step_water_2.m4a",
+   "step_water_3.m4a",
+   "step_water_4.m4a"
+  ]
+ },
+ "step_stone": {
+  "file": "step_stone_1.m4a",
+  "loop": false,
+  "dur": 0.45,
+  "vars": 4,
+  "gain": 0.22,
+  "kind": "sfx",
+  "files": [
+   "step_stone_1.m4a",
+   "step_stone_2.m4a",
+   "step_stone_3.m4a",
+   "step_stone_4.m4a"
+  ]
+ },
+ "jump_cloth": {
+  "file": "jump_cloth.m4a",
+  "loop": false,
+  "dur": 0.6,
+  "vars": 1,
+  "gain": 0.3,
+  "kind": "sfx"
+ },
+ "land_soft": {
+  "file": "land_soft.m4a",
+  "loop": false,
+  "dur": 0.6,
+  "vars": 1,
+  "gain": 0.35,
+  "kind": "sfx"
+ },
+ "cloth_rustle": {
+  "file": "cloth_rustle_1.m4a",
+  "loop": false,
+  "dur": 0.6995,
+  "vars": 3,
+  "gain": 0.25,
+  "kind": "sfx",
+  "files": [
+   "cloth_rustle_1.m4a",
+   "cloth_rustle_2.m4a",
+   "cloth_rustle_3.m4a"
+  ]
+ },
+ "cloth_tear": {
+  "file": "cloth_tear_1.m4a",
+  "loop": false,
+  "dur": 1.6998,
+  "vars": 3,
+  "gain": 0.55,
+  "kind": "sfx",
+  "files": [
+   "cloth_tear_1.m4a",
+   "cloth_tear_2.m4a",
+   "cloth_tear_3.m4a"
+  ]
+ },
+ "cloth_fall": {
+  "file": "cloth_fall_1.m4a",
+  "loop": false,
+  "dur": 1.2993,
+  "vars": 3,
+  "gain": 0.4,
+  "kind": "sfx",
+  "files": [
+   "cloth_fall_1.m4a",
+   "cloth_fall_2.m4a",
+   "cloth_fall_3.m4a"
+  ]
+ },
+ "cloth_whoosh_big": {
+  "file": "cloth_whoosh_big.m4a",
+  "loop": false,
+  "dur": 3.9881,
+  "vars": 1,
+  "gain": 0.7,
+  "kind": "sfx"
+ },
+ "sword_draw": {
+  "file": "sword_draw.m4a",
+  "loop": false,
+  "dur": 1.7,
+  "vars": 1,
+  "gain": 0.5,
+  "kind": "sfx"
+ },
+ "sword_swing": {
+  "file": "sword_swing_1.m4a",
+  "loop": false,
+  "dur": 0.2727,
+  "vars": 4,
+  "gain": 0.4,
+  "kind": "sfx",
+  "files": [
+   "sword_swing_1.m4a",
+   "sword_swing_2.m4a",
+   "sword_swing_3.m4a",
+   "sword_swing_4.m4a"
+  ]
+ },
+ "sword_cut": {
+  "file": "sword_cut_1.m4a",
+  "loop": false,
+  "dur": 1.15,
+  "vars": 4,
+  "gain": 0.85,
+  "kind": "sfx",
+  "files": [
+   "sword_cut_1.m4a",
+   "sword_cut_2.m4a",
+   "sword_cut_3.m4a",
+   "sword_cut_4.m4a"
+  ]
+ },
+ "sword_ring": {
+  "file": "sword_ring.m4a",
+  "loop": false,
+  "dur": 3.0,
+  "vars": 1,
+  "gain": 0.3,
+  "kind": "sfx"
+ },
+ "bow": {
+  "file": "bow.m4a",
+  "loop": false,
+  "dur": 1.5996,
+  "vars": 1,
+  "gain": 0.35,
+  "kind": "sfx"
+ },
+ "crowd_murmur": {
+  "file": "crowd_murmur.m4a",
+  "loop": true,
+  "dur": 11.9893,
+  "vars": 1,
+  "gain": 0.12,
+  "kind": "sfx"
+ },
+ "applause_far": {
+  "file": "applause_far.m4a",
+  "loop": false,
+  "dur": 4.9979,
+  "vars": 1,
+  "gain": 0.3,
+  "kind": "sfx"
+ },
+ "water_lap": {
+  "file": "water_lap.m4a",
+  "loop": true,
+  "dur": 11.9893,
+  "vars": 1,
+  "gain": 0.18,
+  "kind": "sfx"
+ },
+ "wind_night": {
+  "file": "wind_night.m4a",
+  "loop": true,
+  "dur": 16.0,
+  "vars": 1,
+  "gain": 0.18,
+  "kind": "sfx"
+ },
+ "rain_thin": {
+  "file": "rain_thin.m4a",
+  "loop": true,
+  "dur": 10.0053,
+  "vars": 1,
+  "gain": 0.12,
+  "kind": "sfx"
+ },
+ "wood_creak": {
+  "file": "wood_creak_1.m4a",
+  "loop": false,
+  "dur": 1.4995,
+  "vars": 3,
+  "gain": 0.25,
+  "kind": "sfx",
+  "files": [
+   "wood_creak_1.m4a",
+   "wood_creak_2.m4a",
+   "wood_creak_3.m4a"
+  ]
+ },
+ "wheel_turn": {
+  "file": "wheel_turn.m4a",
+  "loop": true,
+  "dur": 8.0,
+  "vars": 1,
+  "gain": 0.3,
+  "kind": "sfx"
+ },
+ "lift_down": {
+  "file": "lift_down.m4a",
+  "loop": false,
+  "dur": 6.0,
+  "vars": 1,
+  "gain": 0.45,
+  "kind": "sfx"
+ },
+ "walls_fall": {
+  "file": "walls_fall.m4a",
+  "loop": false,
+  "dur": 3.3995,
+  "vars": 1,
+  "gain": 0.8,
+  "kind": "sfx"
+ },
+ "ship_horn": {
+  "file": "ship_horn.m4a",
+  "loop": false,
+  "dur": 5.1736,
+  "vars": 1,
+  "gain": 0.45,
+  "kind": "sfx"
+ },
+ "ship_engine": {
+  "file": "ship_engine.m4a",
+  "loop": true,
+  "dur": 8.0,
+  "vars": 1,
+  "gain": 0.2,
+  "kind": "sfx"
+ },
+ "tram_bell": {
+  "file": "tram_bell.m4a",
+  "loop": false,
+  "dur": 2.6,
+  "vars": 1,
+  "gain": 0.2,
+  "kind": "sfx"
+ },
+ "neon_buzz": {
+  "file": "neon_buzz.m4a",
+  "loop": true,
+  "dur": 4.0107,
+  "vars": 1,
+  "gain": 0.05,
+  "kind": "sfx"
+ },
+ "kettle": {
+  "file": "kettle.m4a",
+  "loop": true,
+  "dur": 5.9947,
+  "vars": 1,
+  "gain": 0.1,
+  "kind": "sfx"
+ },
+ "door_slide": {
+  "file": "door_slide.m4a",
+  "loop": false,
+  "dur": 1.25,
+  "vars": 1,
+  "gain": 0.4,
+  "kind": "sfx"
+ },
+ "bell_small": {
+  "file": "bell_small.m4a",
+  "loop": false,
+  "dur": 3.0,
+  "vars": 1,
+  "gain": 0.25,
+  "kind": "sfx"
+ },
+ "birds": {
+  "file": "birds.m4a",
+  "loop": true,
+  "dur": 16.0,
+  "vars": 1,
+  "gain": 0.15,
+  "kind": "sfx"
+ }
+}
