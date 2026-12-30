@@ -1,4 +1,4 @@
-import{Ct as e,Dt as t,Ht as n,It as r,L as i,N as a,R as o,jt as s,lt as c,nt as l,st as u}from"./main-W0jS_P8T.js";var d=new n(.6,.53,-.8).normalize(),f={uW:{value:1}},p=`
+import{Ct as e,Dt as t,Ht as n,It as r,L as i,N as a,R as o,jt as s,lt as c,nt as l,st as u}from"./main-CgBAzxeX.js";var d=new n(.6,.53,-.8).normalize(),f={uW:{value:1}},p=`
 uniform float uT, uW; uniform vec3 uWA; // amplitude, height scale, frequency
 vec3 sway(vec3 w, float h){ float g = .55+.45*sin(uT*.43+w.x*.23)+.3*sin(uT*1.07+w.z*.31); float a = uWA.x*uW*g*h; 
   return a*vec3(sin(uT*uWA.z+w.x*1.7+w.z*1.1)+.6*sin(uT*uWA.z*2.3+w.y*4.+w.x*5.), .35*sin(uT*uWA.z*2.9+w.z*7.+w.x*3.), cos(uT*uWA.z*.9+w.z*1.9)+.5*sin(uT*uWA.z*2.7+w.x*6.)); }`;function m(t,r,i={}){let o=new n(i.amp??.02,i.h??1,i.freq??1.6),s=(e,n)=>{e.uniforms.uT=t.uTime,e.uniforms.uW=f.uW,e.uniforms.uWA={value:o},e.vertexShader=e.vertexShader.replace(`#include <common>`,`#include <common>
