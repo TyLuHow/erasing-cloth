@@ -22,5 +22,8 @@ CC0 asks for no credit; thank you all the same: https://polyhaven.com/license
 - Yuji Syuku — The Yuji Project Authors, SIL Open Font License 1.1
 - Shippori Mincho — The Shippori Mincho Project Authors, SIL Open Font License 1.1
 
+## Hands
+Every hand in the game is posed from the jointed `generic-hand` of the [WebXR Input Profiles](https://github.com/immersive-web/webxr-input-profiles) assets (MIT).
+
 ## Software
 three.js (MIT), Vite (MIT), Playwright (Apache-2.0, tests only), Blender, ffmpeg, NumPy and SciPy (asset building only).
