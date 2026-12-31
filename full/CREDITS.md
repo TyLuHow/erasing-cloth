@@ -1,7 +1,7 @@
 # Credits
 
 ## Made for this game
-Story, code, all characters, both ferries, the village stage, the city, the cellar props, the house, the painted backdrops, every sound effect and all the music. Models were built with Blender scripts (`tools/blender/`), sound and music were synthesised with Python (`tools/audio/`). No recordings, samples or generated images from any service were used.
+Story, code, all characters (with the hands of the people in the garden, `now_hands.glb`), both ferries, the village stage, the city, the cellar props, the house, the painted backdrops, every sound effect and all the music. Models were built with Blender scripts (`tools/blender/`), sound and music were synthesised with Python (`tools/audio/`). No recordings, samples or generated images from any service were used.
 
 ## Poly Haven — CC0 (public domain)
 Loaded directly by the game:
