@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Leaderboard · The Erasing Cloth</title><meta name="viewport" content="width=device-width"><link rel="icon" href="data:,">
+<style>
+@font-face{font-family:'Yuji Syuku';src:url(full/fonts/yuji-syuku.woff2);font-display:swap}@font-face{font-family:'Shippori';src:url(full/fonts/shippori.woff2);font-display:swap}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#050406;color:#efe6d6;font-family:Shippori,Georgia,serif;-webkit-font-smoothing:antialiased}main{max-width:1120px;margin:auto;padding:clamp(28px,6vh,64px) clamp(18px,4vw,48px)}
+h1{font:400 clamp(36px,5vw,68px)/1.05 'Yuji Syuku',serif;margin:0 0 .25em}main>p{font-size:clamp(17px,1.4vw,20px);color:#e4d3b8;margin:0 0 2.2em;max-width:38em;line-height:1.55}a{color:#fff;text-decoration:none;border-bottom:2px solid #e8432a;padding-bottom:2px}a:focus-visible{outline:3px solid #e8432a;outline-offset:4px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 64px;margin-bottom:52px}h2{font:400 clamp(24px,2.2vw,32px)/1.2 'Yuji Syuku',serif;margin:0 0 .2em}section>p{margin:0 0 1em;color:#c9b99e;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:19px}th{font-weight:400;font-size:16px;color:#c9b99e;text-align:left;border-bottom:1px solid #e4d3b855;padding:5px 8px}td{padding:9px 8px;border-bottom:1px solid #e4d3b81f;overflow-wrap:anywhere}.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.n{width:2.4em;color:#c9b99e;font-variant-numeric:tabular-nums}tbody tr:first-child td{color:#ffd8a0}
+</style></head><body><main><h1>Leaderboard</h1><p>Finish either version, and you can put your name here at the end.</p><div class="two">
+<section aria-labelledby="a"><h2 id="a">The full version</h2><p>Fewest failures first, then the shortest time.</p><div data-v="full">Loading …</div></section>
+<section aria-labelledby="b"><h2 id="b">The first version</h2><p>The shortest time first.</p><div data-v="first">Loading …</div></section>
+</div><a href="./">Back to the game</a></main><script src="board.js"></script><script>
+document.querySelectorAll('[data-v]').forEach(function (d) { Board.top(d.dataset.v, 25).then(function (r) { d.replaceChildren(r.length ? Board.table(r, d.dataset.v) : 'Nobody yet. You could be the first.'); }, function () { d.textContent = 'The list could not be loaded just now. Reload the page to try again.'; }); });
+</script></body></html>

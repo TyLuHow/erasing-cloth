@@ -13,4 +13,6 @@ WASD to walk, mouse to look, Space to jump, click to cut, B to bow, F for full s
 
 The title screen asks whether the game may note where you get stuck. Nothing is sent unless you choose Yes, and you can turn it off on the pause screen. The notes hold a random number for the playthrough, rooms, actions, failures, hints, position, frame rate and errors. They hold no names, internet addresses or kind of computer, and they are deleted after 60 days.
 
+At the end of either version you can put a name on the public [leaderboard](https://tyluhow.github.io/erasing-cloth/leaderboard.html): name, failures and time are sent only when you press Save. The list is not linked to the notes.
+
 Credits for materials, models, fonts and software: [first version](first/CREDITS.md), [full version](full/CREDITS.md).
